@@ -1,105 +1,89 @@
 # Free OpenVPN servers (auto-updated)
 
-Updated **2026-12-16 23:59 UTC** - **11 countries**, **17 servers**. A GitHub Actions workflow refreshes this repo every 3 hours.
+Updated **2026-12-17 05:42 UTC** - **9 countries**, **15 servers**. A GitHub Actions workflow refreshes this repo every 3 hours.
 
 Every server listed answered a real OpenVPN handshake from the GitHub runner just before publishing. Ping is measured from that runner (US data center), so treat it as a quality signal rather than your own latency.
 
 | Country | Servers | Fastest |
 |---|---:|---:|
-| 🇧🇾 [Belarus](#by) | 2 | 144.9 ms |
-| 🇨🇦 [Canada](#ca) | 1 | 56.2 ms |
-| 🇨🇴 [Colombia](#co) | 1 | 242.6 ms |
-| 🇭🇷 [Croatia (LOCAL Name: Hrvatska)](#hr) | 1 | 144.7 ms |
-| 🇯🇵 [Japan](#jp) | 3 | 135.1 ms |
-| 🇰🇷 [Korea Republic of](#kr) | 3 | 156.2 ms |
-| 🇱🇻 [Latvia](#lv) | 1 | 143.1 ms |
-| 🇷🇴 [Romania](#ro) | 1 | 139.9 ms |
-| 🇹🇭 [Thailand](#th) | 2 | 231.2 ms |
-| 🇹🇼 [Taiwan](#tw) | 1 | 168.6 ms |
-| 🇺🇸 [United States](#us) | 1 | 659.9 ms |
+| 🇫🇷 [France](#fr) | 1 | 84.9 ms |
+| 🇯🇵 [Japan](#jp) | 3 | 153.8 ms |
+| 🇰🇬 [Kyrgyzstan](#kg) | 1 | 168.6 ms |
+| 🇰🇷 [Korea Republic of](#kr) | 3 | 173.8 ms |
+| 🇵🇾 [Paraguay](#py) | 1 | 162.8 ms |
+| 🇷🇴 [Romania](#ro) | 1 | 157.4 ms |
+| 🇹🇭 [Thailand](#th) | 1 | 257.1 ms |
+| 🇺🇸 [United States](#us) | 2 | 26.1 ms |
+| 🇻🇳 [Viet Nam](#vn) | 2 | 238.6 ms |
 
-<a id="by"></a>
-## 🇧🇾 Belarus
+<a id="fr"></a>
+## 🇫🇷 France
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [BY_178.172.146.95_udp_14639.ovpn](servers/BY/BY_178.172.146.95_udp_14639.ovpn) | udp | 14639 | 144.9 ms | vpngate |
-| 2 | [BY_178.172.245.42_tcp_1588.ovpn](servers/BY/BY_178.172.245.42_tcp_1588.ovpn) | tcp | 1588 | 166.1 ms | vpngate |
-
-<a id="ca"></a>
-## 🇨🇦 Canada
-
-| # | Config | Proto | Port | Ping | Source |
-|--:|---|---|--:|--:|---|
-| 1 | [CA_184.68.30.116_tcp_1697.ovpn](servers/CA/CA_184.68.30.116_tcp_1697.ovpn) | tcp | 1697 | 56.2 ms | vpngate |
-
-<a id="co"></a>
-## 🇨🇴 Colombia
-
-| # | Config | Proto | Port | Ping | Source |
-|--:|---|---|--:|--:|---|
-| 1 | [CO_181.62.52.190_udp_11604.ovpn](servers/CO/CO_181.62.52.190_udp_11604.ovpn) | udp | 11604 | 242.6 ms | vpngate |
-
-<a id="hr"></a>
-## 🇭🇷 Croatia (LOCAL Name: Hrvatska)
-
-| # | Config | Proto | Port | Ping | Source |
-|--:|---|---|--:|--:|---|
-| 1 | [HR_150.40.105.4_tcp_443.ovpn](servers/HR/HR_150.40.105.4_tcp_443.ovpn) | tcp | 443 | 144.7 ms | vpngate |
+| 1 | [FR_92.169.249.163_tcp_1694.ovpn](servers/FR/FR_92.169.249.163_tcp_1694.ovpn) | tcp | 1694 | 84.9 ms | vpngate |
 
 <a id="jp"></a>
 ## 🇯🇵 Japan
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [JP_121.3.173.85_tcp_1797.ovpn](servers/JP/JP_121.3.173.85_tcp_1797.ovpn) | tcp | 1797 | 135.1 ms | vpngate |
-| 2 | [JP_219.100.37.17_tcp_443.ovpn](servers/JP/JP_219.100.37.17_tcp_443.ovpn) | tcp | 443 | 135.4 ms | vpngate |
-| 3 | [JP_219.100.37.172_tcp_443.ovpn](servers/JP/JP_219.100.37.172_tcp_443.ovpn) | tcp | 443 | 135.6 ms | vpngate |
+| 1 | [JP_219.100.37.182_tcp_443.ovpn](servers/JP/JP_219.100.37.182_tcp_443.ovpn) | tcp | 443 | 153.8 ms | vpngate |
+| 2 | [JP_219.100.37.19_tcp_443.ovpn](servers/JP/JP_219.100.37.19_tcp_443.ovpn) | tcp | 443 | 154 ms | vpngate |
+| 3 | [JP_219.100.37.102_tcp_443.ovpn](servers/JP/JP_219.100.37.102_tcp_443.ovpn) | tcp | 443 | 154.4 ms | vpngate |
+
+<a id="kg"></a>
+## 🇰🇬 Kyrgyzstan
+
+| # | Config | Proto | Port | Ping | Source |
+|--:|---|---|--:|--:|---|
+| 1 | [KG_213.109.64.130_tcp_1194.ovpn](servers/KG/KG_213.109.64.130_tcp_1194.ovpn) | tcp | 1194 | 168.6 ms | vpngate |
 
 <a id="kr"></a>
 ## 🇰🇷 Korea Republic of
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [KR_14.32.251.62_tcp_995.ovpn](servers/KR/KR_14.32.251.62_tcp_995.ovpn) | tcp | 995 | 156.2 ms | vpngate |
-| 2 | [KR_220.123.111.248_tcp_995.ovpn](servers/KR/KR_220.123.111.248_tcp_995.ovpn) | tcp | 995 | 157.4 ms | vpngate |
-| 3 | [KR_175.199.235.10_tcp_995.ovpn](servers/KR/KR_175.199.235.10_tcp_995.ovpn) | tcp | 995 | 157.6 ms | vpngate |
+| 1 | [KR_211.177.79.22_tcp_1267.ovpn](servers/KR/KR_211.177.79.22_tcp_1267.ovpn) | tcp | 1267 | 173.8 ms | vpngate |
+| 2 | [KR_121.136.101.250_tcp_995.ovpn](servers/KR/KR_121.136.101.250_tcp_995.ovpn) | tcp | 995 | 173.9 ms | vpngate |
+| 3 | [KR_221.165.229.38_tcp_1632.ovpn](servers/KR/KR_221.165.229.38_tcp_1632.ovpn) | tcp | 1632 | 174.2 ms | vpngate |
 
-<a id="lv"></a>
-## 🇱🇻 Latvia
+<a id="py"></a>
+## 🇵🇾 Paraguay
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [LV_188.112.183.3_tcp_995.ovpn](servers/LV/LV_188.112.183.3_tcp_995.ovpn) | tcp | 995 | 143.1 ms | vpngate |
+| 1 | [PY_181.91.85.30_udp_11539.ovpn](servers/PY/PY_181.91.85.30_udp_11539.ovpn) | udp | 11539 | 162.8 ms | vpngate |
 
 <a id="ro"></a>
 ## 🇷🇴 Romania
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [RO_217.138.212.62_tcp_443.ovpn](servers/RO/RO_217.138.212.62_tcp_443.ovpn) | tcp | 443 | 139.9 ms | vpngate |
+| 1 | [RO_217.138.212.62_tcp_443.ovpn](servers/RO/RO_217.138.212.62_tcp_443.ovpn) | tcp | 443 | 157.4 ms | vpngate |
 
 <a id="th"></a>
 ## 🇹🇭 Thailand
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [TH_183.88.73.5_udp_1577.ovpn](servers/TH/TH_183.88.73.5_udp_1577.ovpn) | udp | 1577 | 231.2 ms | vpngate |
-| 2 | [TH_27.130.97.176_udp_1561.ovpn](servers/TH/TH_27.130.97.176_udp_1561.ovpn) | udp | 1561 | 313.3 ms | vpngate |
-
-<a id="tw"></a>
-## 🇹🇼 Taiwan
-
-| # | Config | Proto | Port | Ping | Source |
-|--:|---|---|--:|--:|---|
-| 1 | [TW_140.111.148.17_tcp_992.ovpn](servers/TW/TW_140.111.148.17_tcp_992.ovpn) | tcp | 992 | 168.6 ms | vpngate |
+| 1 | [TH_27.130.68.229_udp_1727.ovpn](servers/TH/TH_27.130.68.229_udp_1727.ovpn) | udp | 1727 | 257.1 ms | vpngate |
 
 <a id="us"></a>
 ## 🇺🇸 United States
 
 | # | Config | Proto | Port | Ping | Source |
 |--:|---|---|--:|--:|---|
-| 1 | [US_216.59.183.34_tcp_1834.ovpn](servers/US/US_216.59.183.34_tcp_1834.ovpn) | tcp | 1834 | 659.9 ms | vpngate |
+| 1 | [US_184.14.209.125_tcp_1538.ovpn](servers/US/US_184.14.209.125_tcp_1538.ovpn) | tcp | 1538 | 26.1 ms | vpngate |
+| 2 | [US_174.44.74.54_tcp_1380.ovpn](servers/US/US_174.44.74.54_tcp_1380.ovpn) | tcp | 1380 | 28.2 ms | vpngate |
+
+<a id="vn"></a>
+## 🇻🇳 Viet Nam
+
+| # | Config | Proto | Port | Ping | Source |
+|--:|---|---|--:|--:|---|
+| 1 | [VN_42.115.128.111_tcp_1242.ovpn](servers/VN/VN_42.115.128.111_tcp_1242.ovpn) | tcp | 1242 | 238.6 ms | vpngate |
+| 2 | [VN_118.70.180.136_tcp_1396.ovpn](servers/VN/VN_118.70.180.136_tcp_1396.ovpn) | tcp | 1396 | 239.1 ms | vpngate |
 
 ---
 
