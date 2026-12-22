@@ -1,19 +1,83 @@
 {
-  "updated_at": "2026-12-22T06:37:28Z",
+  "updated_at": "2026-12-22T16:41:29Z",
   "countries": {
+    "AR": {
+      "name": "Argentina",
+      "servers": [
+        {
+          "rank": 1,
+          "host": "186.13.208.34",
+          "ip": "186.13.208.34",
+          "port": 10479,
+          "protocol": "udp",
+          "ping_ms": 162.5,
+          "verified_by": "handshake",
+          "source": "vpngate",
+          "file": "servers/AR/AR_186.13.208.34_udp_10479.ovpn"
+        }
+      ]
+    },
+    "AU": {
+      "name": "Australia",
+      "servers": [
+        {
+          "rank": 1,
+          "host": "112.141.32.72",
+          "ip": "112.141.32.72",
+          "port": 1475,
+          "protocol": "tcp",
+          "ping_ms": 227.1,
+          "verified_by": "handshake",
+          "source": "vpngate",
+          "file": "servers/AU/AU_112.141.32.72_tcp_1475.ovpn"
+        }
+      ]
+    },
     "GB": {
       "name": "United Kingdom",
       "servers": [
         {
           "rank": 1,
-          "host": "109.122.3.231",
-          "ip": "109.122.3.231",
-          "port": 65336,
-          "protocol": "udp",
-          "ping_ms": 164.7,
+          "host": "82.35.101.213",
+          "ip": "82.35.101.213",
+          "port": 1468,
+          "protocol": "tcp",
+          "ping_ms": 127.4,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/GB/GB_109.122.3.231_udp_65336.ovpn"
+          "file": "servers/GB/GB_82.35.101.213_tcp_1468.ovpn"
+        }
+      ]
+    },
+    "GD": {
+      "name": "Grenada",
+      "servers": [
+        {
+          "rank": 1,
+          "host": "74.122.88.200",
+          "ip": "74.122.88.200",
+          "port": 443,
+          "protocol": "tcp",
+          "ping_ms": 122.1,
+          "verified_by": "handshake",
+          "source": "vpngate",
+          "file": "servers/GD/GD_74.122.88.200_tcp_443.ovpn"
+        }
+      ]
+    },
+    "HU": {
+      "name": "Hungary",
+      "servers": [
+        {
+          "rank": 1,
+          "host": "89.133.38.115",
+          "ip": "89.133.38.115",
+          "port": 1855,
+          "protocol": "tcp",
+          "ping_ms": 123.5,
+          "verified_by": "handshake",
+          "source": "vpngate",
+          "file": "servers/HU/HU_89.133.38.115_tcp_1855.ovpn"
         }
       ]
     },
@@ -22,52 +86,36 @@
       "servers": [
         {
           "rank": 1,
-          "host": "219.100.37.59",
-          "ip": "219.100.37.59",
-          "port": 443,
-          "protocol": "tcp",
-          "ping_ms": 100.5,
+          "host": "118.0.88.143",
+          "ip": "118.0.88.143",
+          "port": 1121,
+          "protocol": "udp",
+          "ping_ms": 163.5,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/JP/JP_219.100.37.59_tcp_443.ovpn"
+          "file": "servers/JP/JP_118.0.88.143_udp_1121.ovpn"
         },
         {
           "rank": 2,
-          "host": "219.100.37.102",
-          "ip": "219.100.37.102",
-          "port": 443,
+          "host": "59.128.74.144",
+          "ip": "59.128.74.144",
+          "port": 1637,
           "protocol": "tcp",
-          "ping_ms": 100.5,
+          "ping_ms": 169.5,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/JP/JP_219.100.37.102_tcp_443.ovpn"
+          "file": "servers/JP/JP_59.128.74.144_tcp_1637.ovpn"
         },
         {
           "rank": 3,
-          "host": "219.100.37.29",
-          "ip": "219.100.37.29",
-          "port": 443,
+          "host": "126.71.250.101",
+          "ip": "126.71.250.101",
+          "port": 1409,
           "protocol": "tcp",
-          "ping_ms": 100.6,
+          "ping_ms": 169.9,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/JP/JP_219.100.37.29_tcp_443.ovpn"
-        }
-      ]
-    },
-    "KG": {
-      "name": "Kyrgyzstan",
-      "servers": [
-        {
-          "rank": 1,
-          "host": "213.109.64.130",
-          "ip": "213.109.64.130",
-          "port": 1194,
-          "protocol": "tcp",
-          "ping_ms": 227.4,
-          "verified_by": "handshake",
-          "source": "vpngate",
-          "file": "servers/KG/KG_213.109.64.130_tcp_1194.ovpn"
+          "file": "servers/JP/JP_126.71.250.101_tcp_1409.ovpn"
         }
       ]
     },
@@ -76,68 +124,36 @@
       "servers": [
         {
           "rank": 1,
-          "host": "183.98.22.140",
-          "ip": "183.98.22.140",
-          "port": 1810,
+          "host": "211.213.23.156",
+          "ip": "211.213.23.156",
+          "port": 1366,
           "protocol": "tcp",
-          "ping_ms": 123.8,
+          "ping_ms": 186.3,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/KR/KR_183.98.22.140_tcp_1810.ovpn"
+          "file": "servers/KR/KR_211.213.23.156_tcp_1366.ovpn"
         },
         {
           "rank": 2,
-          "host": "220.94.59.166",
-          "ip": "220.94.59.166",
-          "port": 995,
+          "host": "115.22.223.14",
+          "ip": "115.22.223.14",
+          "port": 1762,
           "protocol": "tcp",
-          "ping_ms": 124.0,
+          "ping_ms": 189.4,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/KR/KR_220.94.59.166_tcp_995.ovpn"
+          "file": "servers/KR/KR_115.22.223.14_tcp_1762.ovpn"
         },
         {
           "rank": 3,
-          "host": "14.43.106.184",
-          "ip": "14.43.106.184",
-          "port": 1303,
+          "host": "14.45.235.224",
+          "ip": "14.45.235.224",
+          "port": 995,
           "protocol": "tcp",
-          "ping_ms": 124.4,
+          "ping_ms": 189.5,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/KR/KR_14.43.106.184_tcp_1303.ovpn"
-        }
-      ]
-    },
-    "PE": {
-      "name": "Peru",
-      "servers": [
-        {
-          "rank": 1,
-          "host": "38.25.50.0",
-          "ip": "38.25.50.0",
-          "port": 1370,
-          "protocol": "udp",
-          "ping_ms": 185.4,
-          "verified_by": "handshake",
-          "source": "vpngate",
-          "file": "servers/PE/PE_38.25.50.0_udp_1370.ovpn"
-        }
-      ]
-    },
-    "RU": {
-      "name": "Russian Federation",
-      "servers": [
-        {
-          "rank": 1,
-          "host": "94.229.18.171",
-          "ip": "94.229.18.171",
-          "port": 4363,
-          "protocol": "udp",
-          "ping_ms": 203.2,
-          "verified_by": "handshake",
-          "source": "vpngate",
-          "file": "servers/RU/RU_94.229.18.171_udp_4363.ovpn"
+          "file": "servers/KR/KR_14.45.235.224_tcp_995.ovpn"
         }
       ]
     },
@@ -146,36 +162,52 @@
       "servers": [
         {
           "rank": 1,
-          "host": "27.130.46.135",
-          "ip": "27.130.46.135",
-          "port": 1546,
+          "host": "27.130.74.214",
+          "ip": "27.130.74.214",
+          "port": 1570,
           "protocol": "udp",
-          "ping_ms": 186.9,
+          "ping_ms": 256.7,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/TH/TH_27.130.46.135_udp_1546.ovpn"
+          "file": "servers/TH/TH_27.130.74.214_udp_1570.ovpn"
         },
         {
           "rank": 2,
-          "host": "183.88.6.150",
-          "ip": "183.88.6.150",
-          "port": 9874,
-          "protocol": "udp",
-          "ping_ms": 188.5,
+          "host": "27.130.217.29",
+          "ip": "27.130.217.29",
+          "port": 1540,
+          "protocol": "tcp",
+          "ping_ms": 260.1,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/TH/TH_183.88.6.150_udp_9874.ovpn"
+          "file": "servers/TH/TH_27.130.217.29_tcp_1540.ovpn"
         },
         {
           "rank": 3,
-          "host": "183.88.15.93",
-          "ip": "183.88.15.93",
-          "port": 1782,
+          "host": "182.53.204.196",
+          "ip": "182.53.204.196",
+          "port": 1486,
           "protocol": "udp",
-          "ping_ms": 189.6,
+          "ping_ms": 263.2,
           "verified_by": "handshake",
           "source": "vpngate",
-          "file": "servers/TH/TH_183.88.15.93_udp_1782.ovpn"
+          "file": "servers/TH/TH_182.53.204.196_udp_1486.ovpn"
+        }
+      ]
+    },
+    "UA": {
+      "name": "Ukraine",
+      "servers": [
+        {
+          "rank": 1,
+          "host": "5.58.0.221",
+          "ip": "5.58.0.221",
+          "port": 1195,
+          "protocol": "udp",
+          "ping_ms": 116.5,
+          "verified_by": "handshake",
+          "source": "vpngate",
+          "file": "servers/UA/UA_5.58.0.221_udp_1195.ovpn"
         }
       ]
     },
@@ -188,25 +220,14 @@
           "ip": "64.44.31.151",
           "port": 443,
           "protocol": "tcp",
-          "ping_ms": 50.4,
+          "ping_ms": 18.5,
           "verified_by": "handshake",
           "source": "vpngate",
           "file": "servers/US/US_64.44.31.151_tcp_443.ovpn"
-        },
-        {
-          "rank": 2,
-          "host": "172.248.247.17",
-          "ip": "172.248.247.17",
-          "port": 1431,
-          "protocol": "tcp",
-          "ping_ms": 82.7,
-          "verified_by": "handshake",
-          "source": "vpngate",
-          "file": "servers/US/US_172.248.247.17_tcp_1431.ovpn"
         }
       ]
     }
   },
-  "total_servers": 15,
-  "total_countries": 8
+  "total_servers": 16,
+  "total_countries": 10
 }
